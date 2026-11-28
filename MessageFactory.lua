@@ -88,7 +88,7 @@ end
 function MessageFactory:CreateItemContent(itemId, itemLink)
 	local itemName, itemIcon;
 	itemName = C_Item.GetItemNameByID(itemId)
-	itemIcon = GetItemIcon(itemId)
+	itemIcon = C_Item.GetItemIconByID(itemId)
 	return { id = itemId, link = itemLink, name = itemName, icon = itemIcon, price = "" }
 end
 
